@@ -1,13 +1,13 @@
 cask "tuplenest" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.2"
-  sha256 arm:   "5b5ec1548c35815258c25f32388a0bf61ce2afcdf300a3711b019f874b02e42d",
-         intel: "b05fae75b24d002bbfc0add42d6a9fe78b8184739f58ade01fd48bbf714a0dc8"
+  version "0.2.3"
+  sha256 arm:   "4170c2d0210ed8b0409739046f739cea51cd817b0f5511936193b05b63434624",
+         intel: "62e7588dd2f930c546f214684901936f79864d5c5f7b1347b0eadc0cd3d7c5e4"
 
   url "https://github.com/talaatmagdyx/TupleNest/releases/download/v#{version}/TupleNest_#{version}_#{arch}.dmg"
   name "TupleNest"
-  desc "Desktop SQL client for PostgreSQL"
+  desc "Desktop SQL client for PostgreSQL and SQLite"
   homepage "https://github.com/talaatmagdyx/TupleNest"
 
   livecheck do
